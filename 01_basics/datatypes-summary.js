@@ -19,10 +19,10 @@ let userEmail;
 const id = Symbol("123");
 const anotherId = Symbol("123");
 
-console.log(id === anotherId);
+// console.log(id === anotherId);
 
 const bigNumber = 1234567890123456789012345678901234567890n;
-console.log(bigNumber);
+// console.log(bigNumber);
 
 
 
@@ -41,6 +41,21 @@ const myFunction = function () {
   console.log("hello world");
 };
 
-myFunction();
-console.log(typeof myFunction);
-console.log(typeof heros);
+// myFunction();
+// console.log(typeof myFunction);
+// console.log(typeof heros);
+
+
+//stack (primitive data types) and heap (reference data types) memory allocation
+
+let userOne = {
+    name: "kartik",
+    email: "kartikmandake@gmail.com"
+}
+
+let userTwo = userOne;
+
+userTwo.email = "vamshika@gmail.com";
+
+console.log(userOne);
+console.log(userTwo);
