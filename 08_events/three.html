@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code | Events</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <h1>Chai aur JavaScript</h1>
+    <button id="start">Start</button>
+    <button id="Stop">Stop</button>
+</body>
+<script>
+    const sayDate = function(){
+        console.log("Kartik", new Date())
+    }
+    const printInterval = setInterval(sayDate, 1000, "Hello from Kartik")
+
+    document.querySelector('#Stop').addEventListener('click', function(){
+        clearInterval(printInterval)
+        console.log("Interval cleared")
+    })
+
+    document.querySelector('#start').addEventListener('click', function(){
+        setInterval(sayDate, 1000, "Hello from Kartik")
+        console.log("Interval started")
+    })
+</script>
+</html>
